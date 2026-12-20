@@ -18,7 +18,7 @@ Final-year B.Tech CSE (Hons.) in AI & ML with a FinTech minor, R.V. University, 
 
 ## 👩‍💻 About
 
-I build intelligent systems end to end: data preparation, model development, evaluation, explainability and deployment behind an API. I care about models that people can understand and trust, so I use **SHAP** and **Grad-CAM** in my work.
+I build end-to-end AI/ML systems, from data preparation and model development to evaluation, explainability and deployment. My interests include Computer Vision, NLP and Generative AI (RAG, LLM-based agents). I focus on practical, reliable and interpretable solutions, using techniques such as **SHAP** and **Grad-CAM**.
 
 <br>
 
@@ -38,12 +38,22 @@ I build intelligent systems end to end: data preparation, model development, eva
 <tr>
 <td width="50%" valign="top">
 
+### 🛡️ QuantumGuard
+Full-stack fraud-detection platform that scores credit-card transactions through live prediction APIs, secured with JWT and RBAC. Benchmarked 5 classical and 1 quantum ML model; XGBoost reached **ROC-AUC 0.998**. Built during my HAL internship.
+
+`FastAPI` `React` `XGBoost` `SHAP`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🌾 [Kisan-Mind](https://github.com/Khushi-Jain-05/Kisan_AI)
 Multi-agent AI assistant for farmers: crop-disease detection, spray advisory, market prices and multilingual voice/text help.
 
 `Python` `Vision Transformer` `FastAPI` `Agentic AI`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 [EdgeLearn](https://github.com/Khushi-Jain-05/EdgeLearn)
@@ -52,8 +62,6 @@ Offline RAG tutor that answers textbook questions using OCR, FAISS retrieval and
 `TinyLlama` `Mistral` `FAISS` `Streamlit`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⛓️ [ChainShield](https://github.com/Khushi-Jain-05/ChainShield)
@@ -62,6 +70,8 @@ Real-time intrusion detection that stores tamper-evident forensic evidence on Et
 `Python` `ML` `Solidity` `Ethereum`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎥 [Meeting Intelligence](https://github.com/Khushi-Jain-05/meeting-intelligence)
@@ -70,12 +80,10 @@ Multimodal Google Meet assistant that extracts decisions and tasks, with traceab
 `MediaPipe` `OpenCV` `Deepgram` `Gemini`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 🚗 [Explainable Vehicle Detection](https://github.com/Khushi-Jain-05/Enhanced-VGG-16-for-Accurate-Vehicle-Detection)
-Nighttime traffic monitoring with an enhanced VGG-16 and Grad-CAM, plus an Arduino adaptive high-beam dimming circuit that reduces headlight glare.
+Nighttime traffic monitoring with an enhanced VGG-16 and Grad-CAM, plus an Arduino adaptive high-beam dimming circuit.
 
 `CNN` `VGG-16` `Grad-CAM` `Arduino`
 
