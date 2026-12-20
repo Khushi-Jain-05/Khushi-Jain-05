@@ -18,7 +18,7 @@ Final-year B.Tech CSE (Hons.) in AI & ML with a FinTech minor, R.V. University, 
 
 ## 👩‍💻 About
 
-I build end-to-end AI/ML systems, from data preparation and model development to evaluation, explainability and deployment. My interests include Computer Vision, NLP and Generative AI (RAG, LLM-based agents). I focus on practical, reliable and interpretable solutions, using techniques such as **SHAP** and **Grad-CAM**.
+I build end-to-end AI/ML systems, spanning data preparation, model development, evaluation, explainability and deployment. My interests include Computer Vision, NLP and Generative AI, particularly RAG pipelines and LLM-based agents. I enjoy developing practical, reliable and interpretable AI solutions using techniques such as SHAP and Grad-CAM.
 
 <br>
 
