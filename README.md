@@ -124,16 +124,6 @@ Nighttime traffic monitoring with an enhanced VGG-16 and Grad-CAM, plus an Ardui
 
 <br>
 
-## 📈 GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Khushi-Jain-05&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi-Jain-05&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
-
-</div>
-
-<br>
 
 ## 🎓 Certifications
 
