@@ -129,13 +129,12 @@ Nighttime traffic monitoring with an enhanced VGG-16 and Grad-CAM, plus an Ardui
 
 <br>
 
-## 🎓 Certifications & Hackathons
+## 🎓 Certifications 
 
 - **Distributed Systems** (Elite + Gold), NPTEL, IIT Kanpur
 - **Affective Computing** (Elite + Gold), NPTEL, IIIT Delhi & IIT Madras
 - **Design & Implementation of Human-Computer Interfaces** (Elite + Silver), NPTEL, IIT Guwahati
 - **Programming in Modern C++**, NPTEL, IIT Kharagpur
-- **Winter Hacks 1.0**, participant, national-level AI hackathon, IngeniumSTEM
 
 <br>
 
