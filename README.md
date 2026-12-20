@@ -18,7 +18,7 @@ Final-year B.Tech CSE (Hons.) in AI & ML with a FinTech minor, R.V. University, 
 
 ## 👩‍💻 About
 
-I'm an AI/ML engineer and final-year B.Tech student (CSE, AI & ML, with a FinTech minor) at R.V. University, graduating in 2027.
+Final-year B.Tech student in Computer Science Engineering, specializing in Artificial Intelligence & Machine Learning with a minor in FinTech at R.V. University, graduating in 2027.
 
 I build AI systems that go beyond a notebook: data preparation, model development, evaluation, explainability, and the APIs and interfaces that make them usable. My work spans Generative AI (RAG pipelines, multi-agent systems, LLM-based assistants), NLP, and Computer Vision.
 
