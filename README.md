@@ -105,6 +105,7 @@ Nighttime traffic monitoring with an enhanced VGG-16 and Grad-CAM, plus an Ardui
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
 
 **Backend & Apps** &nbsp;
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -118,17 +119,16 @@ Nighttime traffic monitoring with an enhanced VGG-16 and Grad-CAM, plus an Ardui
 - **AI:** Deep Learning, Computer Vision, NLP, RAG Pipelines, Multi-Agent Systems, LLM Fine-Tuning, Transfer Learning, Transformers, BERT, CNN, RNN/LSTM
 - **Explainability:** SHAP, Grad-CAM
 - **Data & evaluation:** Feature Engineering, SMOTE, PCA, Hyperparameter Tuning, Model Evaluation, Data Augmentation
-- **Other:** XGBoost, REST APIs, JWT/RBAC, Solidity
+- **Other:** REST APIs, JWT/RBAC, Solidity
 
 </details>
 
 <br>
 
-
 ## 🎓 Certifications
 
 <details>
-<summary><b>NPTEL & hackathon</b></summary>
+<summary><b>Certifications & Hackathons</b></summary>
 <br>
 
 - Distributed Systems (Elite + Gold), IIT Kanpur
